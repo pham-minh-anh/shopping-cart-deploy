@@ -1,0 +1,13 @@
+.card {
+  width: clamp(200px, 20vw, 500px);
+  border: 1px dotted black;
+  border-radius: 5px;
+  padding: 20px 50px;
+  margin: 10px;
+  box-shadow: 1px 3px 5px rgb(181, 180, 180);
+}
+
+.image {
+  max-width: 60%;
+  height: auto;
+}

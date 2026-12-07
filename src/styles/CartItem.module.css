@@ -1,0 +1,17 @@
+.item {
+  display: flex;
+  flex-direction: row;
+  height: 100px;
+  width: calc(1000px + 10vw);
+  padding: 10px 50px;
+  padding-left: 0px;
+  margin: 20px 100px;
+  justify-content: space-around;
+  align-items: center;
+  border: 1px dotted black;
+}
+
+.image {
+  max-height: 80%;
+  width: auto;
+}
